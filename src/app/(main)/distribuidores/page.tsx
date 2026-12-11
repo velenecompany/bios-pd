@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import Ubicaciones from '@/components/layout/Ubicaciones'
 
 export default function Distribuidores() {
   const waNumber = process.env.WHATSAPP_NUMBER || '521234567890'
@@ -140,6 +141,8 @@ export default function Distribuidores() {
           </a>
         </div>
       </section>
+
+      <Ubicaciones />
 
       {/* CONTACTO */}
       <section id="contacto" style={{ background: 'var(--cream-dark)', padding: 'clamp(4rem,8vw,7rem) clamp(1.5rem,5vw,5rem)' }}>
