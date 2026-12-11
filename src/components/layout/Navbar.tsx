@@ -31,6 +31,7 @@ export default function Navbar({ cartCount = 0, onCartClick }: NavbarProps) {
             { label: 'Beneficios', href: '#beneficios' },
             { label: 'Nuestra historia', href: '/nuestra-historia' },
             { label: 'Distribuidores', href: '/distribuidores' },
+            { label: 'Ser distribuidor', href: '/ser-distribuidor' },
           ].map(item => (
             <li key={item.label}>
               <Link href={item.href} style={{ fontFamily: 'var(--font-sans)', fontSize: '0.75rem', fontWeight: 400, letterSpacing: '0.1em', textTransform: 'uppercase', color: 'var(--bark-mid)', textDecoration: 'none', whiteSpace: 'nowrap' }}>
@@ -71,6 +72,7 @@ export default function Navbar({ cartCount = 0, onCartClick }: NavbarProps) {
             { label: 'Beneficios', href: '#beneficios' },
             { label: 'Nuestra historia', href: '/nuestra-historia' },
             { label: 'Distribuidores', href: '/distribuidores' },
+            { label: 'Ser distribuidor', href: '/ser-distribuidor' },
             { label: 'Mi cuenta', href: '#registro' },
           ].map(item => (
             <Link key={item.label} href={item.href} onClick={() => setMenuOpen(false)} style={{ fontFamily: 'var(--font-sans)', fontSize: '0.9rem', fontWeight: 400, letterSpacing: '0.12em', textTransform: 'uppercase', color: 'var(--bark-mid)', textDecoration: 'none', padding: '0.5rem 0', borderBottom: '1px solid rgba(61,43,26,0.06)' }}>

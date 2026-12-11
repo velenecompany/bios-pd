@@ -32,7 +32,7 @@ export default function DistribuidoresPreview() {
             <p style={{ fontSize: '1rem', color: 'var(--stone)', lineHeight: 1.8, maxWidth: '400px', marginBottom: '2.5rem' }}>
               Únete a nuestra red de distribuidores y lleva los productos BIOS a tu comunidad.
             </p>
-            <Link href="/distribuidores" style={{ background: 'var(--bark)', color: 'var(--cream)', padding: '0.9rem 2.2rem', borderRadius: '2px', fontFamily: 'var(--font-sans)', fontSize: '0.78rem', fontWeight: 500, letterSpacing: '0.12em', textTransform: 'uppercase', textDecoration: 'none', display: 'inline-block', width: 'fit-content' }}>
+            <Link href="/ser-distribuidor" style={{ background: 'var(--bark)', color: 'var(--cream)', padding: '0.9rem 2.2rem', borderRadius: '2px', fontFamily: 'var(--font-sans)', fontSize: '0.78rem', fontWeight: 500, letterSpacing: '0.12em', textTransform: 'uppercase', textDecoration: 'none', display: 'inline-block', width: 'fit-content' }}>
               Ver programa completo
             </Link>
           </div>

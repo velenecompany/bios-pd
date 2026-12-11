@@ -55,6 +55,7 @@ export default function Footer() {
             { title: 'Empresa', links: [
               { label: 'Por qué BIOS', href: '#beneficios' },
               { label: 'Distribuidores', href: '/distribuidores' },
+            { label: 'Ser distribuidor', href: '/ser-distribuidor' },
               { label: 'Envíos', href: '#envios' },
             ]},
             { title: 'Contacto', links: [
