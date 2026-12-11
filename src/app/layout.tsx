@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from 'next'
 import { Cormorant_Garamond, DM_Sans } from 'next/font/google'
 import './globals.css'
+import SmoothScroll from '@/components/ui/SmoothScroll'
 
 const cormorant = Cormorant_Garamond({
   subsets: ['latin'],
@@ -34,6 +35,7 @@ export default function RootLayout({
   return (
     <html lang="es">
       <body className={`${cormorant.variable} ${dmSans.variable}`}>
+        <SmoothScroll />
         {children}
       </body>
     </html>

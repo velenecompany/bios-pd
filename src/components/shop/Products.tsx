@@ -1,6 +1,7 @@
 'use client'
 import { useState } from 'react'
 import Image from 'next/image'
+import Reveal from '@/components/ui/Reveal'
 import { CartItem } from '@/types/cart'
 
 const products = [
@@ -91,11 +92,11 @@ export default function Products({ onAddToCart }: ProductsProps) {
         </div>
 
         <div className="products-grid">
-          {products.map(p => {
+          {products.map((p, i) => {
             const idx = selected[p.id] ?? 0
             const chosen = p.prices[idx]
             return (
-              <div key={p.id}
+              <Reveal key={p.id} delay={i * 0.1}><div
                 style={{ background: 'var(--cream)', borderRadius: '4px', overflow: 'hidden', transition: 'transform 0.25s' }}
                 onMouseEnter={e => (e.currentTarget.style.transform = 'translateY(-4px)')}
                 onMouseLeave={e => (e.currentTarget.style.transform = 'translateY(0)')}>
@@ -154,7 +155,7 @@ export default function Products({ onAddToCart }: ProductsProps) {
                     + Añadir al carrito
                   </button>
                 </div>
-              </div>
+              </div></Reveal>
             )
           })}
         </div>
