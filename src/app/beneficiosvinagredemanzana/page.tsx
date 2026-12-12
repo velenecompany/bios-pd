@@ -27,7 +27,7 @@ export default function BeneficiosVinagre() {
     <>
       <style>{`
         .ben-hero { display: grid; grid-template-columns: 1.2fr 1fr; gap: 3rem; align-items: center; }
-        .ben-hero-img { position: relative; height: 440px; background: #fff; border-radius: 6px; overflow: hidden; }
+        .ben-hero-img { position: relative; height: 440px; background: radial-gradient(circle at 50% 55%, rgba(212,168,83,0.2), transparent 65%); border-radius: 6px; overflow: hidden; }
         @media (max-width: 900px) { .ben-hero { grid-template-columns: 1fr; } .ben-hero-img { height: 340px; } }
         .ben-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
         .ben-nav-links { display: flex; gap: 2rem; list-style: none; }
@@ -61,7 +61,7 @@ export default function BeneficiosVinagre() {
             Elaborado artesanalmente con manzanas seleccionadas y con la madre de vinagre. Crudo, libre de gluten y sin conservadores.
           </p>
         </div>
-          <div className="ben-hero-img"><Image src="/images/vinagre-hero.jpg" alt="Vinagre de Sidra de Manzana BIOS" fill priority style={{ objectFit: 'contain', padding: '1rem' }} /></div>
+          <div className="ben-hero-img"><Image src="/images/vinagre-sin-fondo.png" alt="Vinagre de Sidra de Manzana BIOS" fill priority style={{ objectFit: 'contain', padding: '1rem' }} /></div>
         </div>
       </section>
 
