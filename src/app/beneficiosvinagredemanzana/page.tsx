@@ -15,6 +15,10 @@ const beneficios = [
   { title: 'Contiene compuestos antioxidantes', desc: 'Puede contener polifenoles y otros compuestos provenientes de la manzana y del proceso de fermentación.' },
   { title: 'Puede ayudar a prolongar la saciedad', desc: 'Útil para personas que buscan controlar porciones y consumo calórico.' },
   { title: 'Puede formar parte de una alimentación saludable', desc: 'Utilizado en ensaladas, aderezos y alimentos, permite aportar sabor sin añadir muchas calorías.' },
+  { title: 'Puede ayudar con las náuseas y el malestar estomacal leve', desc: 'Tradicionalmente se toma diluido en agua para el malestar estomacal ocasional. La evidencia científica es limitada y no a todas las personas les cae bien.' },
+  { title: 'Puede contribuir a la presión arterial', desc: 'Algunos estudios preliminares sugieren un efecto pequeño. No sustituye el tratamiento médico.' },
+  { title: 'Puede ayudar a reducir la inflamación', desc: 'Sus compuestos antioxidantes se han estudiado por un posible efecto antiinflamatorio, aún en investigación preliminar.' },
+  { title: 'Uso tradicional para el cabello', desc: 'Diluido en agua, se usa como enjuague para dar brillo al cabello y ayudar con la caspa leve. Prueba primero en una zona pequeña.' },
 ]
 
 export default function BeneficiosVinagre() {
