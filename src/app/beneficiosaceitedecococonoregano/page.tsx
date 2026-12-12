@@ -20,7 +20,7 @@ export default function BeneficiosAceite() {
     <>
       <style>{`
         .ben-hero { display: grid; grid-template-columns: 1.2fr 1fr; gap: 3rem; align-items: center; }
-        .ben-hero-img { position: relative; height: 440px; background: transparent; border-radius: 6px; overflow: hidden; }
+        .ben-hero-img { position: relative; height: 440px; background: transparent; border-radius: 6px; overflow: visible; margin-top: 2rem; }
         @media (max-width: 900px) { .ben-hero { grid-template-columns: 1fr; } .ben-hero-img { height: 340px; } }
         .ben-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
         .ben-nav-links { display: flex; gap: 2rem; list-style: none; }
