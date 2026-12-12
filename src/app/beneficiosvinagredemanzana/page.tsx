@@ -80,6 +80,15 @@ export default function BeneficiosVinagre() {
         </p>
       </section>
 
+      <section style={{ background: 'var(--white)', padding: 'clamp(3rem,6vw,5rem) clamp(1.5rem,5vw,5rem)' }}>
+        <p style={{ fontSize: '0.7rem', fontWeight: 500, letterSpacing: '0.22em', textTransform: 'uppercase', color: 'var(--moss)', marginBottom: '1rem' }}>Cómo se usa</p>
+        <h2 style={{ fontFamily: 'var(--font-serif)', fontSize: 'clamp(2rem,4vw,3.2rem)', fontWeight: 300, color: 'var(--bark)', lineHeight: 1.15, marginBottom: '2rem' }}>Una cucharada <em style={{ color: 'var(--moss)' }}>al día.</em></h2>
+        <div style={{ background: 'var(--cream)', borderRadius: '4px', padding: '2rem', maxWidth: '720px' }}>
+          <p style={{ fontFamily: 'var(--font-serif)', fontSize: '1.4rem', color: 'var(--bark)', lineHeight: 1.5, marginBottom: '1rem' }}>1 cucharada diluida en medio vaso de agua, en ayunas.</p>
+          <p style={{ fontSize: '0.85rem', color: 'var(--stone)', lineHeight: 1.7 }}>Siempre dilúyelo: tomado puro puede irritar la garganta y dañar el esmalte de los dientes. Agita la botella antes de usar. Si tienes gastritis, úlcera, reflujo o tomas medicamentos, consulta a tu médico antes de consumirlo.</p>
+        </div>
+      </section>
+
       <section style={{ background: 'var(--cream-dark)', padding: 'clamp(4rem,8vw,6rem) clamp(1.5rem,5vw,5rem)', textAlign: 'center' }}>
         <h2 style={{ fontFamily: 'var(--font-serif)', fontSize: 'clamp(1.8rem,3.5vw,2.8rem)', fontWeight: 300, color: 'var(--bark)', marginBottom: '1.5rem' }}>
           Pruébalo <em style={{ color: 'var(--moss)' }}>hoy.</em>
