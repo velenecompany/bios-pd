@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import Image from 'next/image'
 
 export const metadata = {
   title: 'Beneficios del Aceite de Coco con Orégano | BIOS Productos Naturales',
@@ -18,6 +19,9 @@ export default function BeneficiosAceite() {
   return (
     <>
       <style>{`
+        .ben-hero { display: grid; grid-template-columns: 1.2fr 1fr; gap: 3rem; align-items: center; }
+        .ben-hero-img { position: relative; height: 440px; background: #fff; border-radius: 6px; overflow: hidden; }
+        @media (max-width: 900px) { .ben-hero { grid-template-columns: 1fr; } .ben-hero-img { height: 340px; } }
         .ben-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
         .ben-nav-links { display: flex; gap: 2rem; list-style: none; }
         @media (max-width: 900px) { .ben-grid { grid-template-columns: repeat(2, 1fr); } }
@@ -38,7 +42,7 @@ export default function BeneficiosAceite() {
       </nav>
 
       <section style={{ background: 'var(--bark)', padding: 'clamp(8rem,12vw,10rem) clamp(1.5rem,5vw,5rem) clamp(4rem,8vw,6rem)' }}>
-        <div style={{ maxWidth: '720px' }}>
+        <div className="ben-hero"><div style={{ maxWidth: '720px' }}>
           <p style={{ fontSize: '0.7rem', fontWeight: 500, letterSpacing: '0.22em', textTransform: 'uppercase', color: 'var(--gold-light)', marginBottom: '1.5rem', display: 'flex', alignItems: 'center', gap: '0.8rem' }}>
             <span style={{ display: 'block', width: '22px', height: '1px', background: 'var(--gold-light)' }}></span>
             Conoce los beneficios
@@ -49,6 +53,8 @@ export default function BeneficiosAceite() {
           <p style={{ fontSize: 'clamp(0.95rem,2vw,1.05rem)', fontWeight: 300, color: 'var(--stone-light)', lineHeight: 1.8, maxWidth: '540px' }}>
             Aceite de coco procesado en frío con orégano 100% natural. Elaborado artesanalmente, sin aditivos, sin conservadores y sin químicos.
           </p>
+        </div>
+          <div className="ben-hero-img"><Image src="/images/aceite-coco.jpg" alt="Aceite de Coco con Orégano BIOS" fill priority style={{ objectFit: 'contain', padding: '1rem' }} /></div>
         </div>
       </section>
 
